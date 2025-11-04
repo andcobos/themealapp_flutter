@@ -22,6 +22,7 @@ class MealDetail {
   final String id;
   final String name;
   final String instructions;
+  final String thumbnail;
   final List<String> ingredients;
   final List<String> tags;
 
@@ -29,6 +30,7 @@ class MealDetail {
     required this.id,
     required this.name,
     required this.instructions,
+    required this.thumbnail,
     required this.ingredients,
     required this.tags,
   });
@@ -53,6 +55,7 @@ class MealDetail {
       id: json['idMeal'],
       name: json['strMeal'],
       instructions: json['strInstructions'] ?? '',
+      thumbnail: json['strMealThumb'] ?? '',
       ingredients: ingredients,
       tags: tags,
     );
